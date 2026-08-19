@@ -1,0 +1,2775 @@
+{
+  "generatedAt": "2026-07-17",
+  "services": [
+    {
+      "key": "youtube",
+      "name": "YouTube Premium",
+      "plan": "Individual (personal) plan, monthly",
+      "entries": [
+        {
+          "country": "United States",
+          "iso2": "US",
+          "currency": "USD",
+          "price": 15.99,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "Price shown pre-tax; US sales tax added at checkout depending on state"
+        },
+        {
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "currency": "GBP",
+          "price": 12.99,
+          "period": "month",
+          "confidence": "medium",
+          "verified": false,
+          "notes": "VAT-inclusive"
+        },
+        {
+          "country": "Ireland",
+          "iso2": "IE",
+          "currency": "EUR",
+          "price": 12.99,
+          "period": "month",
+          "confidence": "low",
+          "verified": false,
+          "notes": "VAT-inclusive; Eurozone tier"
+        },
+        {
+          "country": "France",
+          "iso2": "FR",
+          "currency": "EUR",
+          "price": 12.99,
+          "period": "month",
+          "confidence": "medium",
+          "verified": false,
+          "notes": "VAT-inclusive"
+        },
+        {
+          "country": "Germany",
+          "iso2": "DE",
+          "currency": "EUR",
+          "price": 12.99,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "VAT-inclusive"
+        },
+        {
+          "country": "Spain",
+          "iso2": "ES",
+          "currency": "EUR",
+          "price": 12.99,
+          "period": "month",
+          "confidence": "medium",
+          "verified": false,
+          "notes": "VAT-inclusive"
+        },
+        {
+          "country": "Italy",
+          "iso2": "IT",
+          "currency": "EUR",
+          "price": 12.99,
+          "period": "month",
+          "confidence": "medium",
+          "verified": false,
+          "notes": "VAT-inclusive"
+        },
+        {
+          "country": "Portugal",
+          "iso2": "PT",
+          "currency": "EUR",
+          "price": 12.99,
+          "period": "month",
+          "confidence": "low",
+          "verified": false,
+          "notes": "VAT-inclusive"
+        },
+        {
+          "country": "Netherlands",
+          "iso2": "NL",
+          "currency": "EUR",
+          "price": 12.99,
+          "period": "month",
+          "confidence": "medium",
+          "verified": false,
+          "notes": "VAT-inclusive"
+        },
+        {
+          "country": "Belgium",
+          "iso2": "BE",
+          "currency": "EUR",
+          "price": 12.99,
+          "period": "month",
+          "confidence": "low",
+          "verified": false,
+          "notes": "VAT-inclusive"
+        },
+        {
+          "country": "Austria",
+          "iso2": "AT",
+          "currency": "EUR",
+          "price": 12.99,
+          "period": "month",
+          "confidence": "low",
+          "verified": false,
+          "notes": "VAT-inclusive"
+        },
+        {
+          "country": "Greece",
+          "iso2": "GR",
+          "currency": "EUR",
+          "price": 12.99,
+          "period": "month",
+          "confidence": "low",
+          "verified": false,
+          "notes": "VAT-inclusive"
+        },
+        {
+          "country": "Switzerland",
+          "iso2": "CH",
+          "currency": "CHF",
+          "price": 17.9,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "Highest-priced market"
+        },
+        {
+          "country": "Sweden",
+          "iso2": "SE",
+          "currency": "SEK",
+          "price": 149,
+          "period": "month",
+          "confidence": "medium",
+          "verified": false,
+          "notes": "VAT-inclusive; some sources still list 119 SEK (pre-hike)"
+        },
+        {
+          "country": "Norway",
+          "iso2": "NO",
+          "currency": "NOK",
+          "price": 169,
+          "period": "month",
+          "confidence": "medium",
+          "verified": false,
+          "notes": "VAT-inclusive"
+        },
+        {
+          "country": "Denmark",
+          "iso2": "DK",
+          "currency": "DKK",
+          "price": 139,
+          "period": "month",
+          "confidence": "medium",
+          "verified": false,
+          "notes": "VAT-inclusive"
+        },
+        {
+          "country": "Poland",
+          "iso2": "PL",
+          "currency": "PLN",
+          "price": 29.99,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "VAT-inclusive"
+        },
+        {
+          "country": "Czech Republic",
+          "iso2": "CZ",
+          "currency": "CZK",
+          "price": 209,
+          "period": "month",
+          "confidence": "medium",
+          "verified": false,
+          "notes": "VAT-inclusive; raised in 2024-2025 hikes"
+        },
+        {
+          "country": "Romania",
+          "iso2": "RO",
+          "currency": "RON",
+          "price": 29.99,
+          "period": "month",
+          "confidence": "low",
+          "verified": false,
+          "notes": "VAT-inclusive"
+        },
+        {
+          "country": "Ukraine",
+          "iso2": "UA",
+          "currency": "UAH",
+          "price": 99,
+          "period": "month",
+          "confidence": "medium",
+          "verified": true,
+          "notes": "VAT-inclusive"
+        },
+        {
+          "country": "Turkey",
+          "iso2": "TR",
+          "currency": "TRY",
+          "price": 119.99,
+          "period": "month",
+          "confidence": "medium",
+          "verified": true,
+          "notes": "Turkey re-prices frequently due to inflation; may already be higher"
+        },
+        {
+          "country": "Canada",
+          "iso2": "CA",
+          "currency": "CAD",
+          "price": 14.99,
+          "period": "month",
+          "confidence": "medium",
+          "verified": false,
+          "notes": "Pre-tax; GST/PST added at checkout"
+        },
+        {
+          "country": "Mexico",
+          "iso2": "MX",
+          "currency": "MXN",
+          "price": 159,
+          "period": "month",
+          "confidence": "low",
+          "verified": false,
+          "notes": "Sources conflict between 119 and 159 MXN"
+        },
+        {
+          "country": "Brazil",
+          "iso2": "BR",
+          "currency": "BRL",
+          "price": 26.9,
+          "period": "month",
+          "confidence": "medium",
+          "verified": false,
+          "notes": "Tax-inclusive"
+        },
+        {
+          "country": "Argentina",
+          "iso2": "AR",
+          "currency": "ARS",
+          "price": 3399,
+          "period": "month",
+          "confidence": "low",
+          "verified": false,
+          "notes": "Highly volatile due to inflation and foreign-service taxes; older sources show 899-1,099 ARS"
+        },
+        {
+          "country": "Chile",
+          "iso2": "CL",
+          "currency": "CLP",
+          "price": 5300,
+          "period": "month",
+          "confidence": "medium",
+          "verified": false,
+          "notes": "Tax-inclusive"
+        },
+        {
+          "country": "Colombia",
+          "iso2": "CO",
+          "currency": "COP",
+          "price": 21900,
+          "period": "month",
+          "confidence": "medium",
+          "verified": false,
+          "notes": "Converterhub lists 17,900 (likely pre-hike)"
+        },
+        {
+          "country": "Peru",
+          "iso2": "PE",
+          "currency": "PEN",
+          "price": 21.9,
+          "period": "month",
+          "confidence": "medium",
+          "verified": false,
+          "notes": "Tax-inclusive"
+        },
+        {
+          "country": "India",
+          "iso2": "IN",
+          "currency": "INR",
+          "price": 149,
+          "period": "month",
+          "confidence": "medium",
+          "verified": true,
+          "notes": "GST-inclusive"
+        },
+        {
+          "country": "Pakistan",
+          "iso2": "PK",
+          "currency": "PKR",
+          "price": 479,
+          "period": "month",
+          "confidence": "medium",
+          "verified": true
+        },
+        {
+          "country": "Sri Lanka",
+          "iso2": "LK",
+          "currency": "LKR",
+          "price": 929,
+          "period": "month",
+          "confidence": "medium",
+          "verified": false
+        },
+        {
+          "country": "Indonesia",
+          "iso2": "ID",
+          "currency": "IDR",
+          "price": 71400,
+          "period": "month",
+          "confidence": "medium",
+          "verified": false,
+          "notes": "Tax-inclusive"
+        },
+        {
+          "country": "Philippines",
+          "iso2": "PH",
+          "currency": "PHP",
+          "price": 189,
+          "period": "month",
+          "confidence": "medium",
+          "verified": false
+        },
+        {
+          "country": "Vietnam",
+          "iso2": "VN",
+          "currency": "VND",
+          "price": 79000,
+          "period": "month",
+          "confidence": "medium",
+          "verified": false
+        },
+        {
+          "country": "Thailand",
+          "iso2": "TH",
+          "currency": "THB",
+          "price": 179,
+          "period": "month",
+          "confidence": "medium",
+          "verified": false
+        },
+        {
+          "country": "Malaysia",
+          "iso2": "MY",
+          "currency": "MYR",
+          "price": 23.9,
+          "period": "month",
+          "confidence": "medium",
+          "verified": false
+        },
+        {
+          "country": "Singapore",
+          "iso2": "SG",
+          "currency": "SGD",
+          "price": 13.98,
+          "period": "month",
+          "confidence": "medium",
+          "verified": false,
+          "notes": "Raised in 2024-2025 hikes"
+        },
+        {
+          "country": "Japan",
+          "iso2": "JP",
+          "currency": "JPY",
+          "price": 1280,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "Tax-inclusive"
+        },
+        {
+          "country": "South Korea",
+          "iso2": "KR",
+          "currency": "KRW",
+          "price": 14900,
+          "period": "month",
+          "confidence": "high",
+          "verified": false
+        },
+        {
+          "country": "Taiwan",
+          "iso2": "TW",
+          "currency": "TWD",
+          "price": 179,
+          "period": "month",
+          "confidence": "low",
+          "verified": false,
+          "notes": "Not individually re-confirmed for 2026"
+        },
+        {
+          "country": "Hong Kong",
+          "iso2": "HK",
+          "currency": "HKD",
+          "price": 58,
+          "period": "month",
+          "confidence": "low",
+          "verified": false,
+          "notes": "Not individually re-confirmed for 2026"
+        },
+        {
+          "country": "Australia",
+          "iso2": "AU",
+          "currency": "AUD",
+          "price": 22.99,
+          "period": "month",
+          "confidence": "medium",
+          "verified": false,
+          "notes": "GST-inclusive; older sources list 16.99 (pre-hike)"
+        },
+        {
+          "country": "New Zealand",
+          "iso2": "NZ",
+          "currency": "NZD",
+          "price": 17.99,
+          "period": "month",
+          "confidence": "low",
+          "verified": false,
+          "notes": "GST-inclusive; may be higher after recent hikes"
+        },
+        {
+          "country": "South Africa",
+          "iso2": "ZA",
+          "currency": "ZAR",
+          "price": 81.99,
+          "period": "month",
+          "confidence": "medium",
+          "verified": false,
+          "notes": "VAT-inclusive; techpoint.africa reported a 2026 hike"
+        },
+        {
+          "country": "Nigeria",
+          "iso2": "NG",
+          "currency": "NGN",
+          "price": 2200,
+          "period": "month",
+          "confidence": "medium",
+          "verified": true,
+          "notes": "PriceWorld March 2026 still listed 1,700 NGN"
+        },
+        {
+          "country": "Egypt",
+          "iso2": "EG",
+          "currency": "EGP",
+          "price": 87.99,
+          "period": "month",
+          "confidence": "high",
+          "verified": true
+        },
+        {
+          "country": "Saudi Arabia",
+          "iso2": "SA",
+          "currency": "SAR",
+          "price": 23.99,
+          "period": "month",
+          "confidence": "medium",
+          "verified": false,
+          "notes": "VAT-inclusive"
+        },
+        {
+          "country": "United Arab Emirates",
+          "iso2": "AE",
+          "currency": "AED",
+          "price": 23.99,
+          "period": "month",
+          "confidence": "medium",
+          "verified": false,
+          "notes": "VAT-inclusive"
+        }
+      ]
+    },
+    {
+      "key": "canva",
+      "name": "Canva Pro",
+      "plan": "Canva Pro \u2014 Individual (1 person), monthly billing",
+      "entries": [
+        {
+          "country": "United States",
+          "iso2": "US",
+          "currency": "USD",
+          "price": 15,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "Billed monthly; annual is $120/yr. Pre-tax; US sales tax added at checkout by state."
+        },
+        {
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "currency": "GBP",
+          "price": 12.99,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "VAT-inclusive as displayed to UK consumers; annual approx \u00a3100/yr."
+        },
+        {
+          "country": "Germany",
+          "iso2": "DE",
+          "currency": "EUR",
+          "price": 11.99,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "VAT-inclusive; annual approx \u20ac109.99/yr. Same eurozone price band."
+        },
+        {
+          "country": "France",
+          "iso2": "FR",
+          "currency": "EUR",
+          "price": 11.99,
+          "period": "month",
+          "confidence": "medium",
+          "verified": false,
+          "notes": "Some FR sources quote \u20ac12.99; eurozone band \u20ac11.99\u201312.99. VAT-inclusive."
+        },
+        {
+          "country": "Spain",
+          "iso2": "ES",
+          "currency": "EUR",
+          "price": 11.99,
+          "period": "month",
+          "confidence": "medium",
+          "verified": false,
+          "notes": "VAT-inclusive; assumed eurozone parity."
+        },
+        {
+          "country": "Italy",
+          "iso2": "IT",
+          "currency": "EUR",
+          "price": 11.99,
+          "period": "month",
+          "confidence": "medium",
+          "verified": false,
+          "notes": "VAT-inclusive; assumed eurozone parity."
+        },
+        {
+          "country": "Netherlands",
+          "iso2": "NL",
+          "currency": "EUR",
+          "price": 11.99,
+          "period": "month",
+          "confidence": "medium",
+          "verified": false,
+          "notes": "VAT-inclusive; assumed eurozone parity."
+        },
+        {
+          "country": "Belgium",
+          "iso2": "BE",
+          "currency": "EUR",
+          "price": 11.99,
+          "period": "month",
+          "confidence": "medium",
+          "verified": false,
+          "notes": "VAT-inclusive; assumed eurozone parity."
+        },
+        {
+          "country": "Austria",
+          "iso2": "AT",
+          "currency": "EUR",
+          "price": 11.99,
+          "period": "month",
+          "confidence": "medium",
+          "verified": false,
+          "notes": "VAT-inclusive; assumed eurozone parity."
+        },
+        {
+          "country": "Portugal",
+          "iso2": "PT",
+          "currency": "EUR",
+          "price": 11.99,
+          "period": "month",
+          "confidence": "medium",
+          "verified": false,
+          "notes": "VAT-inclusive; assumed eurozone parity."
+        },
+        {
+          "country": "Ireland",
+          "iso2": "IE",
+          "currency": "EUR",
+          "price": 11.99,
+          "period": "month",
+          "confidence": "medium",
+          "verified": false,
+          "notes": "VAT-inclusive; assumed eurozone parity."
+        },
+        {
+          "country": "Poland",
+          "iso2": "PL",
+          "currency": "PLN",
+          "price": 49.99,
+          "period": "month",
+          "confidence": "medium",
+          "verified": false,
+          "notes": "Approx 50 PLN/mo; annual approx 449.99 PLN. VAT-inclusive."
+        },
+        {
+          "country": "Ukraine",
+          "iso2": "UA",
+          "currency": "UAH",
+          "price": 5200,
+          "period": "year",
+          "confidence": "medium",
+          "verified": false,
+          "notes": "Official annual approx 5200 UAH (~433 UAH/mo effective); monthly-only price not clearly published."
+        },
+        {
+          "country": "Turkey",
+          "iso2": "TR",
+          "currency": "TRY",
+          "price": 240,
+          "period": "month",
+          "confidence": "low",
+          "verified": true,
+          "notes": "~\u20ba100/mo reported; Turkish lira pricing changes frequently with inflation, may be higher now."
+        },
+        {
+          "country": "Japan",
+          "iso2": "JP",
+          "currency": "JPY",
+          "price": 1180,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "Monthly \u00a51,180; annual \u00a58,300 (~\u00a5691/mo). Tax-inclusive."
+        },
+        {
+          "country": "South Korea",
+          "iso2": "KR",
+          "currency": "KRW",
+          "price": 9900,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "Monthly \u20a99,900; annual \u20a999,000."
+        },
+        {
+          "country": "Taiwan",
+          "iso2": "TW",
+          "currency": "TWD",
+          "price": 450,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "Monthly NT$450; annual NT$3,600."
+        },
+        {
+          "country": "Hong Kong",
+          "iso2": "HK",
+          "currency": "HKD",
+          "price": 120,
+          "period": "month",
+          "confidence": "medium",
+          "verified": false,
+          "notes": "Monthly HK$120; annual HK$960."
+        },
+        {
+          "country": "Singapore",
+          "iso2": "SG",
+          "currency": "SGD",
+          "price": 18,
+          "period": "month",
+          "confidence": "medium",
+          "verified": false,
+          "notes": "~S$18/mo. GST-inclusive as shown."
+        },
+        {
+          "country": "Malaysia",
+          "iso2": "MY",
+          "currency": "MYR",
+          "price": 30,
+          "period": "month",
+          "confidence": "medium",
+          "verified": false,
+          "notes": "~RM30/mo."
+        },
+        {
+          "country": "Thailand",
+          "iso2": "TH",
+          "currency": "THB",
+          "price": 230,
+          "period": "month",
+          "confidence": "medium",
+          "verified": false,
+          "notes": "~\u0e3f230/mo. One of the Canva Pro Lite trial markets."
+        },
+        {
+          "country": "Vietnam",
+          "iso2": "VN",
+          "currency": "VND",
+          "price": 150000,
+          "period": "month",
+          "confidence": "medium",
+          "verified": false,
+          "notes": "Monthly 150,000\u0111; annual ~1,300,000\u0111."
+        },
+        {
+          "country": "Indonesia",
+          "iso2": "ID",
+          "currency": "IDR",
+          "price": 95000,
+          "period": "month",
+          "confidence": "medium",
+          "verified": true,
+          "notes": "~Rp95,000/mo. Canva Pro Lite trial market."
+        },
+        {
+          "country": "Philippines",
+          "iso2": "PH",
+          "currency": "PHP",
+          "price": 300,
+          "period": "month",
+          "confidence": "medium",
+          "verified": true,
+          "notes": "~\u20b1300/mo. Canva Pro Lite trial market."
+        },
+        {
+          "country": "India",
+          "iso2": "IN",
+          "currency": "INR",
+          "price": 499,
+          "period": "month",
+          "confidence": "high",
+          "verified": true,
+          "notes": "Monthly \u20b9499; annual ~\u20b93,999\u20134,500. GST-inclusive."
+        },
+        {
+          "country": "Pakistan",
+          "iso2": "PK",
+          "currency": "USD",
+          "price": 12.99,
+          "period": "month",
+          "confidence": "low",
+          "verified": false,
+          "notes": "Canva appears to bill Pakistan in USD (~PKR 3,800 after forex); no confirmed local PKR list price. Value uncertain."
+        },
+        {
+          "country": "Australia",
+          "iso2": "AU",
+          "currency": "AUD",
+          "price": 20,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "Monthly A$20; annual A$165. GST-inclusive."
+        },
+        {
+          "country": "Canada",
+          "iso2": "CA",
+          "currency": "CAD",
+          "price": 17.99,
+          "period": "month",
+          "confidence": "low",
+          "verified": false,
+          "notes": "~C$17.99/mo historically; may have risen with 2025/26 hike. Taxes added at checkout."
+        },
+        {
+          "country": "Mexico",
+          "iso2": "MX",
+          "currency": "MXN",
+          "price": 150,
+          "period": "month",
+          "confidence": "medium",
+          "verified": false,
+          "notes": "~MX$150/mo."
+        },
+        {
+          "country": "Brazil",
+          "iso2": "BR",
+          "currency": "BRL",
+          "price": 34.9,
+          "period": "month",
+          "confidence": "low",
+          "verified": false,
+          "notes": "Sources conflict R$30\u201335/mo; ~R$34.90 estimate."
+        },
+        {
+          "country": "United Arab Emirates",
+          "iso2": "AE",
+          "currency": "AED",
+          "price": 48,
+          "period": "month",
+          "confidence": "medium",
+          "verified": false,
+          "notes": "~AED48/mo."
+        },
+        {
+          "country": "Egypt",
+          "iso2": "EG",
+          "currency": "EGP",
+          "price": 120,
+          "period": "month",
+          "confidence": "medium",
+          "verified": true,
+          "notes": "~\u00a3E120/mo; among cheapest markets."
+        },
+        {
+          "country": "Nigeria",
+          "iso2": "NG",
+          "currency": "NGN",
+          "price": 5500,
+          "period": "month",
+          "confidence": "medium",
+          "verified": true,
+          "notes": "Raised from \u20a62,800 to \u20a65,500/mo in Feb 2026 as legacy pricing was removed."
+        }
+      ]
+    },
+    {
+      "key": "adobe",
+      "name": "Adobe Creative Cloud",
+      "plan": "Creative Cloud Pro (All Apps successor), individual, annual plan billed monthly",
+      "entries": [
+        {
+          "country": "United States",
+          "iso2": "US",
+          "currency": "USD",
+          "price": 69.99,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "Pre-tax; sales tax added at checkout. Standard tier is US$54.99/mo. 'All Apps' was renamed Creative Cloud Pro in Aug 2025."
+        },
+        {
+          "country": "Canada",
+          "iso2": "CA",
+          "currency": "CAD",
+          "price": 91.99,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "Pre-tax; GST/PST added at checkout."
+        },
+        {
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "currency": "GBP",
+          "price": 66.49,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "VAT-inclusive. Old All Apps was ~\u00a356.98; Pro is the current all-apps plan."
+        },
+        {
+          "country": "Germany",
+          "iso2": "DE",
+          "currency": "EUR",
+          "price": 77.99,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "VAT-inclusive (19%)."
+        },
+        {
+          "country": "France",
+          "iso2": "FR",
+          "currency": "EUR",
+          "price": 78.65,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "VAT-inclusive (20%)."
+        },
+        {
+          "country": "Italy",
+          "iso2": "IT",
+          "currency": "EUR",
+          "price": 79.96,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "VAT-inclusive (22%)."
+        },
+        {
+          "country": "Spain",
+          "iso2": "ES",
+          "currency": "EUR",
+          "price": 79.3,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "VAT-inclusive (21%)."
+        },
+        {
+          "country": "Netherlands",
+          "iso2": "NL",
+          "currency": "EUR",
+          "price": 79.3,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "VAT-inclusive (21%)."
+        },
+        {
+          "country": "Belgium",
+          "iso2": "BE",
+          "currency": "EUR",
+          "price": 79.3,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "VAT-inclusive (21%)."
+        },
+        {
+          "country": "Austria",
+          "iso2": "AT",
+          "currency": "EUR",
+          "price": 78.65,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "VAT-inclusive (20%)."
+        },
+        {
+          "country": "Ireland",
+          "iso2": "IE",
+          "currency": "EUR",
+          "price": 80.61,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "VAT-inclusive (23%)."
+        },
+        {
+          "country": "Portugal",
+          "iso2": "PT",
+          "currency": "EUR",
+          "price": 80.61,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "VAT-inclusive (23%)."
+        },
+        {
+          "country": "Finland",
+          "iso2": "FI",
+          "currency": "EUR",
+          "price": 82.25,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "VAT-inclusive (25.5%)."
+        },
+        {
+          "country": "Greece",
+          "iso2": "GR",
+          "currency": "EUR",
+          "price": 81.27,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "VAT-inclusive (24%)."
+        },
+        {
+          "country": "Poland",
+          "iso2": "PL",
+          "currency": "EUR",
+          "price": 80.61,
+          "period": "month",
+          "confidence": "medium",
+          "verified": false,
+          "notes": "Adobe bills Poland in EUR; VAT-inclusive (23%)."
+        },
+        {
+          "country": "Czech Republic",
+          "iso2": "CZ",
+          "currency": "EUR",
+          "price": 79.3,
+          "period": "month",
+          "confidence": "medium",
+          "verified": false,
+          "notes": "Adobe bills Czechia in EUR; VAT-inclusive (21%)."
+        },
+        {
+          "country": "Hungary",
+          "iso2": "HU",
+          "currency": "EUR",
+          "price": 83.23,
+          "period": "month",
+          "confidence": "medium",
+          "verified": false,
+          "notes": "Adobe bills Hungary in EUR; VAT-inclusive (27%)."
+        },
+        {
+          "country": "Romania",
+          "iso2": "RO",
+          "currency": "EUR",
+          "price": 79.3,
+          "period": "month",
+          "confidence": "medium",
+          "verified": false,
+          "notes": "Adobe bills Romania in EUR; VAT-inclusive (21%)."
+        },
+        {
+          "country": "Switzerland",
+          "iso2": "CH",
+          "currency": "CHF",
+          "price": 73.9,
+          "period": "month",
+          "confidence": "low",
+          "verified": false,
+          "notes": "Approx from USD-equivalent; VAT-inclusive (8.1%)."
+        },
+        {
+          "country": "Sweden",
+          "iso2": "SE",
+          "currency": "SEK",
+          "price": 899,
+          "period": "month",
+          "confidence": "low",
+          "verified": false,
+          "notes": "Approx from USD-equivalent; VAT-inclusive (25%)."
+        },
+        {
+          "country": "Norway",
+          "iso2": "NO",
+          "currency": "NOK",
+          "price": 1005,
+          "period": "month",
+          "confidence": "low",
+          "verified": false,
+          "notes": "Approx from USD-equivalent; VAT-inclusive (25%)."
+        },
+        {
+          "country": "Denmark",
+          "iso2": "DK",
+          "currency": "DKK",
+          "price": 633,
+          "period": "month",
+          "confidence": "low",
+          "verified": false,
+          "notes": "Approx from USD-equivalent; VAT-inclusive (25%)."
+        },
+        {
+          "country": "Ukraine",
+          "iso2": "UA",
+          "currency": "UAH",
+          "price": 3345,
+          "period": "month",
+          "confidence": "low",
+          "verified": false,
+          "notes": "Approx; Adobe may bill Ukraine in USD/EUR."
+        },
+        {
+          "country": "Turkey",
+          "iso2": "TR",
+          "currency": "TRY",
+          "price": 1627.2,
+          "period": "month",
+          "confidence": "medium",
+          "verified": true,
+          "notes": "VAT-inclusive. Standard tier ~\u20ba1,268.40/mo. Turkey is a known cheap market."
+        },
+        {
+          "country": "Mexico",
+          "iso2": "MX",
+          "currency": "MXN",
+          "price": 1055.29,
+          "period": "month",
+          "confidence": "low",
+          "verified": false,
+          "notes": "Sources conflict; MXN 1,055.29 may be Standard/promo. VAT-inclusive (16%)."
+        },
+        {
+          "country": "Brazil",
+          "iso2": "BR",
+          "currency": "BRL",
+          "price": 320,
+          "period": "month",
+          "confidence": "medium",
+          "verified": false,
+          "notes": "Tax-inclusive as displayed."
+        },
+        {
+          "country": "Argentina",
+          "iso2": "AR",
+          "currency": "ARS",
+          "price": 59035.9,
+          "period": "month",
+          "confidence": "low",
+          "verified": true,
+          "notes": "Peso highly volatile; includes local taxes. Cheap market."
+        },
+        {
+          "country": "Chile",
+          "iso2": "CL",
+          "currency": "CLP",
+          "price": 47300,
+          "period": "month",
+          "confidence": "low",
+          "verified": false,
+          "notes": "Approx from USD-equivalent; tax-inclusive."
+        },
+        {
+          "country": "Peru",
+          "iso2": "PE",
+          "currency": "PEN",
+          "price": 297,
+          "period": "month",
+          "confidence": "low",
+          "verified": false,
+          "notes": "Approx from USD-equivalent."
+        },
+        {
+          "country": "India",
+          "iso2": "IN",
+          "currency": "INR",
+          "price": 4630,
+          "period": "month",
+          "confidence": "low",
+          "verified": true,
+          "notes": "18% GST added. Cheaper Standard all-apps tier is \u20b92,132.26/mo incl GST (\u20b91,199 first-year promo)."
+        },
+        {
+          "country": "Pakistan",
+          "iso2": "PK",
+          "currency": "USD",
+          "price": 67.99,
+          "period": "month",
+          "confidence": "low",
+          "verified": false,
+          "notes": "Adobe bills in USD; local availability via card only."
+        },
+        {
+          "country": "Sri Lanka",
+          "iso2": "LK",
+          "currency": "USD",
+          "price": 67.99,
+          "period": "month",
+          "confidence": "medium",
+          "verified": false,
+          "notes": "Adobe bills in USD."
+        },
+        {
+          "country": "Indonesia",
+          "iso2": "ID",
+          "currency": "IDR",
+          "price": 1004000,
+          "period": "month",
+          "confidence": "low",
+          "verified": false,
+          "notes": "Approx from USD-equivalent."
+        },
+        {
+          "country": "Philippines",
+          "iso2": "PH",
+          "currency": "PHP",
+          "price": 3962,
+          "period": "month",
+          "confidence": "low",
+          "verified": false,
+          "notes": "Approx; FairSubs \u20b12,144.80 appears to be first-year promo."
+        },
+        {
+          "country": "Vietnam",
+          "iso2": "VN",
+          "currency": "USD",
+          "price": 67.99,
+          "period": "month",
+          "confidence": "medium",
+          "verified": false,
+          "notes": "Adobe bills Vietnam in USD."
+        },
+        {
+          "country": "Thailand",
+          "iso2": "TH",
+          "currency": "THB",
+          "price": 2559,
+          "period": "month",
+          "confidence": "low",
+          "verified": false,
+          "notes": "Approx; FairSubs \u0e3f1,295.77 appears to be promo."
+        },
+        {
+          "country": "Malaysia",
+          "iso2": "MY",
+          "currency": "MYR",
+          "price": 352,
+          "period": "month",
+          "confidence": "low",
+          "verified": false,
+          "notes": "Approx from USD-equivalent."
+        },
+        {
+          "country": "Singapore",
+          "iso2": "SG",
+          "currency": "SGD",
+          "price": 93.98,
+          "period": "month",
+          "confidence": "low",
+          "verified": false,
+          "notes": "Approx; GST-inclusive (9%)."
+        },
+        {
+          "country": "Japan",
+          "iso2": "JP",
+          "currency": "JPY",
+          "price": 8380,
+          "period": "month",
+          "confidence": "low",
+          "verified": false,
+          "notes": "Approx from USD-equivalent; consumption-tax-inclusive (10%). FairSubs \u00a54,539 is a promo."
+        },
+        {
+          "country": "South Korea",
+          "iso2": "KR",
+          "currency": "KRW",
+          "price": 78100,
+          "period": "month",
+          "confidence": "low",
+          "verified": true,
+          "notes": "Approx; FairSubs \u20a958,200 appears to be promo. VAT-inclusive (10%)."
+        },
+        {
+          "country": "Taiwan",
+          "iso2": "TW",
+          "currency": "TWD",
+          "price": 2162,
+          "period": "month",
+          "confidence": "low",
+          "verified": false,
+          "notes": "Approx from USD-equivalent."
+        },
+        {
+          "country": "Hong Kong",
+          "iso2": "HK",
+          "currency": "HKD",
+          "price": 525,
+          "period": "month",
+          "confidence": "low",
+          "verified": false,
+          "notes": "Approx from USD-equivalent."
+        },
+        {
+          "country": "Australia",
+          "iso2": "AU",
+          "currency": "AUD",
+          "price": 113.49,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "GST-inclusive. Legacy All Apps was ~A$96.99."
+        },
+        {
+          "country": "New Zealand",
+          "iso2": "NZ",
+          "currency": "NZD",
+          "price": 125,
+          "period": "month",
+          "confidence": "low",
+          "verified": false,
+          "notes": "Approx; GST-inclusive (15%)."
+        },
+        {
+          "country": "South Africa",
+          "iso2": "ZA",
+          "currency": "ZAR",
+          "price": 1635,
+          "period": "month",
+          "confidence": "low",
+          "verified": false,
+          "notes": "Approx; VAT-inclusive (15%)."
+        },
+        {
+          "country": "Nigeria",
+          "iso2": "NG",
+          "currency": "NGN",
+          "price": 127600,
+          "period": "month",
+          "confidence": "low",
+          "verified": false,
+          "notes": "Approx; naira volatile, Adobe may bill in USD."
+        },
+        {
+          "country": "Kenya",
+          "iso2": "KE",
+          "currency": "KES",
+          "price": 10174,
+          "period": "month",
+          "confidence": "low",
+          "verified": false,
+          "notes": "Approx from USD-equivalent."
+        },
+        {
+          "country": "Morocco",
+          "iso2": "MA",
+          "currency": "MAD",
+          "price": 706,
+          "period": "month",
+          "confidence": "low",
+          "verified": false,
+          "notes": "Approx from USD-equivalent."
+        },
+        {
+          "country": "Saudi Arabia",
+          "iso2": "SA",
+          "currency": "SAR",
+          "price": 293.25,
+          "period": "month",
+          "confidence": "low",
+          "verified": false,
+          "notes": "Approx; VAT-inclusive (15%)."
+        },
+        {
+          "country": "United Arab Emirates",
+          "iso2": "AE",
+          "currency": "AED",
+          "price": 262,
+          "period": "month",
+          "confidence": "low",
+          "verified": false,
+          "notes": "Approx; VAT-inclusive (5%)."
+        },
+        {
+          "country": "Israel",
+          "iso2": "IL",
+          "currency": "ILS",
+          "price": 275,
+          "period": "month",
+          "confidence": "low",
+          "verified": false,
+          "notes": "Approx from USD-equivalent."
+        },
+        {
+          "country": "Qatar",
+          "iso2": "QA",
+          "currency": "QAR",
+          "price": 248,
+          "period": "month",
+          "confidence": "low",
+          "verified": false,
+          "notes": "Approx from USD-equivalent."
+        },
+        {
+          "country": "Kazakhstan",
+          "iso2": "KZ",
+          "currency": "KZT",
+          "price": 40200,
+          "period": "month",
+          "confidence": "low",
+          "verified": false,
+          "notes": "Approx from USD-equivalent."
+        }
+      ]
+    },
+    {
+      "key": "chatgpt",
+      "name": "ChatGPT Plus",
+      "plan": "Plus, individual, monthly",
+      "entries": [
+        {
+          "country": "United States",
+          "iso2": "US",
+          "currency": "USD",
+          "price": 20,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "Base $20/mo; US sales tax added in some states at checkout"
+        },
+        {
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "currency": "GBP",
+          "price": 19.99,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "20% UK VAT; some sources show \u00a320.00 VAT-inclusive"
+        },
+        {
+          "country": "Germany",
+          "iso2": "DE",
+          "currency": "EUR",
+          "price": 22.99,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "Flat EUR multicurrency price; VAT-inclusive. Some guides quote ~\u20ac23.80 with 19% VAT computed on $20 base"
+        },
+        {
+          "country": "France",
+          "iso2": "FR",
+          "currency": "EUR",
+          "price": 22.99,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "VAT-inclusive EUR price"
+        },
+        {
+          "country": "Italy",
+          "iso2": "IT",
+          "currency": "EUR",
+          "price": 22.99,
+          "period": "month",
+          "confidence": "medium",
+          "verified": false,
+          "notes": "Some sources cite up to ~\u20ac24.40 with 22% VAT"
+        },
+        {
+          "country": "Spain",
+          "iso2": "ES",
+          "currency": "EUR",
+          "price": 22.99,
+          "period": "month",
+          "confidence": "medium",
+          "verified": false,
+          "notes": "VAT-inclusive EUR price"
+        },
+        {
+          "country": "Portugal",
+          "iso2": "PT",
+          "currency": "EUR",
+          "price": 22.99,
+          "period": "month",
+          "confidence": "low",
+          "verified": false,
+          "notes": "VAT-inclusive EUR price; not independently confirmed"
+        },
+        {
+          "country": "Netherlands",
+          "iso2": "NL",
+          "currency": "EUR",
+          "price": 22.99,
+          "period": "month",
+          "confidence": "medium",
+          "verified": false,
+          "notes": "~21% VAT; some quote ~\u20ac23"
+        },
+        {
+          "country": "Belgium",
+          "iso2": "BE",
+          "currency": "EUR",
+          "price": 22.99,
+          "period": "month",
+          "confidence": "low",
+          "verified": false,
+          "notes": "VAT-inclusive EUR price"
+        },
+        {
+          "country": "Austria",
+          "iso2": "AT",
+          "currency": "EUR",
+          "price": 22.99,
+          "period": "month",
+          "confidence": "low",
+          "verified": false,
+          "notes": "VAT-inclusive EUR price"
+        },
+        {
+          "country": "Ireland",
+          "iso2": "IE",
+          "currency": "EUR",
+          "price": 22.99,
+          "period": "month",
+          "confidence": "low",
+          "verified": false,
+          "notes": "23% VAT; VAT-inclusive EUR price"
+        },
+        {
+          "country": "Greece",
+          "iso2": "GR",
+          "currency": "EUR",
+          "price": 22.99,
+          "period": "month",
+          "confidence": "low",
+          "verified": false,
+          "notes": "VAT-inclusive EUR price"
+        },
+        {
+          "country": "Finland",
+          "iso2": "FI",
+          "currency": "EUR",
+          "price": 22.99,
+          "period": "month",
+          "confidence": "low",
+          "verified": false,
+          "notes": "VAT-inclusive EUR price"
+        },
+        {
+          "country": "Poland",
+          "iso2": "PL",
+          "currency": "EUR",
+          "price": 22.99,
+          "period": "month",
+          "confidence": "low",
+          "verified": false,
+          "notes": "Likely billed in EUR at \u20ac22.99 VAT-inclusive; local PLN billing not confirmed"
+        },
+        {
+          "country": "Denmark",
+          "iso2": "DK",
+          "currency": "DKK",
+          "price": 179,
+          "period": "month",
+          "confidence": "medium",
+          "verified": false,
+          "notes": "25% VAT-inclusive; OpenAI bills in DKK"
+        },
+        {
+          "country": "Switzerland",
+          "iso2": "CH",
+          "currency": "CHF",
+          "price": 25.9,
+          "period": "month",
+          "confidence": "medium",
+          "verified": false,
+          "notes": "8.1% VAT; some guides quote ~CHF 20"
+        },
+        {
+          "country": "Canada",
+          "iso2": "CA",
+          "currency": "CAD",
+          "price": 24.99,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "GST/HST/PST may be added depending on province"
+        },
+        {
+          "country": "Mexico",
+          "iso2": "MX",
+          "currency": "MXN",
+          "price": 399,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "16% IVA; some guides quote MXN 380-420"
+        },
+        {
+          "country": "Brazil",
+          "iso2": "BR",
+          "currency": "BRL",
+          "price": 99.9,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "OpenAI bills in BRL; App Store price often higher (~R$119.90)"
+        },
+        {
+          "country": "Argentina",
+          "iso2": "AR",
+          "currency": "USD",
+          "price": 20,
+          "period": "month",
+          "confidence": "medium",
+          "verified": true,
+          "notes": "OpenAI local ARS pricing; taxes (IVA/PAIS) may apply. Some older sources still show USD 19.99"
+        },
+        {
+          "country": "Chile",
+          "iso2": "CL",
+          "currency": "CLP",
+          "price": 18990,
+          "period": "month",
+          "confidence": "medium",
+          "verified": false,
+          "notes": "OpenAI local CLP pricing; 19% IVA context"
+        },
+        {
+          "country": "Colombia",
+          "iso2": "CO",
+          "currency": "COP",
+          "price": 79900,
+          "period": "month",
+          "confidence": "medium",
+          "verified": false,
+          "notes": "OpenAI local COP pricing"
+        },
+        {
+          "country": "India",
+          "iso2": "IN",
+          "currency": "INR",
+          "price": 1999,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "18% GST may be added on top of \u20b91,999 base; UPI/INR billing supported"
+        },
+        {
+          "country": "Japan",
+          "iso2": "JP",
+          "currency": "JPY",
+          "price": 3000,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "10% consumption tax; OpenAI bills in JPY"
+        },
+        {
+          "country": "South Korea",
+          "iso2": "KR",
+          "currency": "KRW",
+          "price": 29000,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "OpenAI bills in KRW; 10% VAT"
+        },
+        {
+          "country": "Taiwan",
+          "iso2": "TW",
+          "currency": "TWD",
+          "price": 690,
+          "period": "month",
+          "confidence": "medium",
+          "verified": false,
+          "notes": "OpenAI bills in TWD"
+        },
+        {
+          "country": "Philippines",
+          "iso2": "PH",
+          "currency": "PHP",
+          "price": 1100,
+          "period": "month",
+          "confidence": "medium",
+          "verified": true,
+          "notes": "OpenAI local PHP pricing; 12% VAT context"
+        },
+        {
+          "country": "Indonesia",
+          "iso2": "ID",
+          "currency": "IDR",
+          "price": 320000,
+          "period": "month",
+          "confidence": "low",
+          "verified": true,
+          "notes": "~IDR 299,000; unclear if OpenAI bills IDR vs USD-converted; 11-12% VAT context"
+        },
+        {
+          "country": "Vietnam",
+          "iso2": "VN",
+          "currency": "USD",
+          "price": 20,
+          "period": "month",
+          "confidence": "medium",
+          "verified": false,
+          "notes": "VND not supported by OpenAI multicurrency; billed in USD at $20"
+        },
+        {
+          "country": "Thailand",
+          "iso2": "TH",
+          "currency": "USD",
+          "price": 20,
+          "period": "month",
+          "confidence": "low",
+          "verified": false,
+          "notes": "Plus likely billed in USD; only ChatGPT Go seen priced in THB (\u0e3f259)"
+        },
+        {
+          "country": "Singapore",
+          "iso2": "SG",
+          "currency": "SGD",
+          "price": 28,
+          "period": "month",
+          "confidence": "low",
+          "verified": false,
+          "notes": "~S$27-29 incl. 9% GST; exact OpenAI SGD figure not firmly confirmed"
+        },
+        {
+          "country": "Australia",
+          "iso2": "AU",
+          "currency": "AUD",
+          "price": 29.99,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "10% GST-inclusive; OpenAI bills in AUD"
+        },
+        {
+          "country": "South Africa",
+          "iso2": "ZA",
+          "currency": "ZAR",
+          "price": 399,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "15% VAT-inclusive; OpenAI added ZAR billing Oct 2025"
+        },
+        {
+          "country": "Nigeria",
+          "iso2": "NG",
+          "currency": "NGN",
+          "price": 31500,
+          "period": "month",
+          "confidence": "medium",
+          "verified": false,
+          "notes": "7.5% VAT on digital services; figures vary \u20a631,500-\u20a633,800"
+        },
+        {
+          "country": "Egypt",
+          "iso2": "EG",
+          "currency": "EGP",
+          "price": 1000,
+          "period": "month",
+          "confidence": "low",
+          "verified": true,
+          "notes": "~EGP 650-700; may be USD-converted rather than native EGP billing"
+        },
+        {
+          "country": "Pakistan",
+          "iso2": "PK",
+          "currency": "PKR",
+          "price": 5700,
+          "period": "month",
+          "confidence": "medium",
+          "verified": true,
+          "notes": "OpenAI local PKR pricing"
+        },
+        {
+          "country": "Turkey",
+          "iso2": "TR",
+          "currency": "TRY",
+          "price": 999.99,
+          "period": "month",
+          "confidence": "medium",
+          "verified": true,
+          "notes": "Conflicting data: some aggregators show \u20ba999.99. \u20ba499.99 corroborated by recent App Store test"
+        },
+        {
+          "country": "Ukraine",
+          "iso2": "UA",
+          "currency": "USD",
+          "price": 20,
+          "period": "month",
+          "confidence": "low",
+          "verified": false,
+          "notes": "Billed in USD (~$20); local VAT/digital tax may raise effective cost to ~$22-24"
+        },
+        {
+          "country": "Saudi Arabia",
+          "iso2": "SA",
+          "currency": "SAR",
+          "price": 99,
+          "period": "month",
+          "confidence": "medium",
+          "verified": false,
+          "notes": "~SAR 99-100; 15% VAT context"
+        },
+        {
+          "country": "United Arab Emirates",
+          "iso2": "AE",
+          "currency": "AED",
+          "price": 79,
+          "period": "month",
+          "confidence": "medium",
+          "verified": false,
+          "notes": "~AED 79-85; 5% VAT context"
+        },
+        {
+          "country": "Qatar",
+          "iso2": "QA",
+          "currency": "QAR",
+          "price": 70,
+          "period": "month",
+          "confidence": "medium",
+          "verified": false,
+          "notes": "OpenAI local QAR pricing"
+        }
+      ]
+    },
+    {
+      "key": "microsoft365",
+      "name": "Microsoft 365",
+      "plan": "Microsoft 365 Personal (1 person), monthly billing",
+      "entries": [
+        {
+          "country": "United States",
+          "iso2": "US",
+          "currency": "USD",
+          "price": 9.99,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "Price shown pre-tax; also $99.99/year. Includes Copilot."
+        },
+        {
+          "country": "Canada",
+          "iso2": "CA",
+          "currency": "CAD",
+          "price": 11.5,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "Pre-tax; also CAD$115/year"
+        },
+        {
+          "country": "Mexico",
+          "iso2": "MX",
+          "currency": "MXN",
+          "price": 184.99,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "Also MXN$1,849/year"
+        },
+        {
+          "country": "Brazil",
+          "iso2": "BR",
+          "currency": "BRL",
+          "price": 51,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "Also R$509/year"
+        },
+        {
+          "country": "Argentina",
+          "iso2": "AR",
+          "currency": "ARS",
+          "price": 3699,
+          "period": "month",
+          "confidence": "high",
+          "verified": true,
+          "notes": "Also ARS$37,199/year; billed in local pesos"
+        },
+        {
+          "country": "Chile",
+          "iso2": "CL",
+          "currency": "CLP",
+          "price": 8490,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "Also CLP$84,990/year"
+        },
+        {
+          "country": "Colombia",
+          "iso2": "CO",
+          "currency": "COP",
+          "price": 36999,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "Also COP$369,999/year"
+        },
+        {
+          "country": "Peru",
+          "iso2": "PE",
+          "currency": "PEN",
+          "price": 30.99,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "Also S/308.99/year"
+        },
+        {
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "currency": "GBP",
+          "price": 8.49,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "VAT-incl; also \u00a384.99/year (raised from \u00a359.99 with Copilot)"
+        },
+        {
+          "country": "Ireland",
+          "iso2": "IE",
+          "currency": "EUR",
+          "price": 10,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "VAT-incl; also \u20ac99/year"
+        },
+        {
+          "country": "France",
+          "iso2": "FR",
+          "currency": "EUR",
+          "price": 10,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "VAT-incl; also \u20ac99/year"
+        },
+        {
+          "country": "Germany",
+          "iso2": "DE",
+          "currency": "EUR",
+          "price": 10,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "Sold as 'Microsoft 365 Single'; VAT-incl; also \u20ac99/year"
+        },
+        {
+          "country": "Spain",
+          "iso2": "ES",
+          "currency": "EUR",
+          "price": 10,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "VAT-incl; also \u20ac99/year"
+        },
+        {
+          "country": "Italy",
+          "iso2": "IT",
+          "currency": "EUR",
+          "price": 10,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "VAT-incl; also \u20ac99/year"
+        },
+        {
+          "country": "Portugal",
+          "iso2": "PT",
+          "currency": "EUR",
+          "price": 10,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "VAT-incl; also \u20ac99/year"
+        },
+        {
+          "country": "Netherlands",
+          "iso2": "NL",
+          "currency": "EUR",
+          "price": 10,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "VAT-incl; also \u20ac99/year"
+        },
+        {
+          "country": "Finland",
+          "iso2": "FI",
+          "currency": "EUR",
+          "price": 10,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "VAT-incl; also \u20ac99/year"
+        },
+        {
+          "country": "Austria",
+          "iso2": "AT",
+          "currency": "EUR",
+          "price": 10,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "'Single'; VAT-incl; also \u20ac99/year"
+        },
+        {
+          "country": "Greece",
+          "iso2": "GR",
+          "currency": "EUR",
+          "price": 10,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "VAT-incl; also \u20ac99/year"
+        },
+        {
+          "country": "Sweden",
+          "iso2": "SE",
+          "currency": "SEK",
+          "price": 119.99,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "VAT-incl; also 1,199.99 kr/year"
+        },
+        {
+          "country": "Norway",
+          "iso2": "NO",
+          "currency": "NOK",
+          "price": 121,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "VAT-incl; also kr 1,189/year"
+        },
+        {
+          "country": "Denmark",
+          "iso2": "DK",
+          "currency": "DKK",
+          "price": 78.99,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "VAT-incl; also 789 kr/year"
+        },
+        {
+          "country": "Switzerland",
+          "iso2": "CH",
+          "currency": "CHF",
+          "price": 9.95,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "'Single'; also CHF 99.95/year"
+        },
+        {
+          "country": "Poland",
+          "iso2": "PL",
+          "currency": "PLN",
+          "price": 42.99,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "VAT-incl; also 429.99 z\u0142/year"
+        },
+        {
+          "country": "Czechia",
+          "iso2": "CZ",
+          "currency": "CZK",
+          "price": 269,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "VAT-incl; also 2,699 K\u010d/year"
+        },
+        {
+          "country": "Hungary",
+          "iso2": "HU",
+          "currency": "HUF",
+          "price": 3549,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "VAT-incl; also 35,499 Ft/year"
+        },
+        {
+          "country": "Romania",
+          "iso2": "RO",
+          "currency": "RON",
+          "price": 48.49,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "VAT-incl; also 484.99 RON/year"
+        },
+        {
+          "country": "Ukraine",
+          "iso2": "UA",
+          "currency": "UAH",
+          "price": 269,
+          "period": "month",
+          "confidence": "high",
+          "verified": true,
+          "notes": "Also 2,699 \u20b4/year"
+        },
+        {
+          "country": "Turkey",
+          "iso2": "TR",
+          "currency": "TRY",
+          "price": 329.99,
+          "period": "month",
+          "confidence": "high",
+          "verified": true,
+          "notes": "VAT-incl; also \u20ba3,299.99/year"
+        },
+        {
+          "country": "India",
+          "iso2": "IN",
+          "currency": "INR",
+          "price": 689,
+          "period": "month",
+          "confidence": "high",
+          "verified": true,
+          "notes": "incl GST; also \u20b96,899/year"
+        },
+        {
+          "country": "Pakistan",
+          "iso2": "PK",
+          "currency": "PKR",
+          "price": 2299,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "Also Rs22,999/year"
+        },
+        {
+          "country": "Indonesia",
+          "iso2": "ID",
+          "currency": "IDR",
+          "price": 135999,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "Also Rp1,359,999/year"
+        },
+        {
+          "country": "Philippines",
+          "iso2": "PH",
+          "currency": "PHP",
+          "price": 489,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "Also \u20b14,899/year"
+        },
+        {
+          "country": "Vietnam",
+          "iso2": "VN",
+          "currency": "VND",
+          "price": 210000,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "Also 2,099,000 \u20ab/year"
+        },
+        {
+          "country": "Thailand",
+          "iso2": "TH",
+          "currency": "THB",
+          "price": 299,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "Also \u0e3f2,999/year"
+        },
+        {
+          "country": "Malaysia",
+          "iso2": "MY",
+          "currency": "MYR",
+          "price": 44,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "incl VAT; also RM440/year"
+        },
+        {
+          "country": "Singapore",
+          "iso2": "SG",
+          "currency": "SGD",
+          "price": 15.49,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "Also SG$154.99/year"
+        },
+        {
+          "country": "Japan",
+          "iso2": "JP",
+          "currency": "JPY",
+          "price": 2130,
+          "period": "month",
+          "confidence": "medium",
+          "verified": false,
+          "notes": "Also \u00a521,300/year; raised ~\u00a56,400 with Copilot Feb 2025"
+        },
+        {
+          "country": "South Korea",
+          "iso2": "KR",
+          "currency": "KRW",
+          "price": 12500,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "Also \u20a9125,000/year"
+        },
+        {
+          "country": "Taiwan",
+          "iso2": "TW",
+          "currency": "TWD",
+          "price": 309,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "Also NT$3,090/year"
+        },
+        {
+          "country": "Hong Kong",
+          "iso2": "HK",
+          "currency": "HKD",
+          "price": 78,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "Also HK$780/year"
+        },
+        {
+          "country": "Australia",
+          "iso2": "AU",
+          "currency": "AUD",
+          "price": 16,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "GST-incl; also AU$159/year"
+        },
+        {
+          "country": "New Zealand",
+          "iso2": "NZ",
+          "currency": "NZD",
+          "price": 17,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "GST-incl; also NZ$179/year"
+        },
+        {
+          "country": "South Africa",
+          "iso2": "ZA",
+          "currency": "ZAR",
+          "price": 159,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "VAT-incl; also R1,599/year"
+        },
+        {
+          "country": "Nigeria",
+          "iso2": "NG",
+          "currency": "NGN",
+          "price": 7199,
+          "period": "month",
+          "confidence": "high",
+          "verified": true,
+          "notes": "Also \u20a671,999/year"
+        },
+        {
+          "country": "Egypt",
+          "iso2": "EG",
+          "currency": "EGP",
+          "price": 239,
+          "period": "month",
+          "confidence": "high",
+          "verified": true,
+          "notes": "Also EGP2,399/year"
+        },
+        {
+          "country": "Saudi Arabia",
+          "iso2": "SA",
+          "currency": "SAR",
+          "price": 42.99,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "Also 429.99 SAR/year"
+        },
+        {
+          "country": "United Arab Emirates",
+          "iso2": "AE",
+          "currency": "USD",
+          "price": 9.99,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "UAE store bills in USD; also USD$99.99/year"
+        },
+        {
+          "country": "Israel",
+          "iso2": "IL",
+          "currency": "ILS",
+          "price": 43,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "Also \u20aa429/year"
+        }
+      ]
+    },
+    {
+      "key": "linkedin",
+      "name": "LinkedIn Premium",
+      "plan": "Premium Career, monthly",
+      "entries": [
+        {
+          "country": "United States",
+          "iso2": "US",
+          "currency": "USD",
+          "price": 29.99,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "Historical standard price; LinkedIn is rolling out $39.99/mo for some new-subscriber cohorts. Pre-tax; sales tax added at checkout."
+        },
+        {
+          "country": "Canada",
+          "iso2": "CA",
+          "currency": "CAD",
+          "price": 39.99,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "Verified mid-2026; pre-tax."
+        },
+        {
+          "country": "Mexico",
+          "iso2": "MX",
+          "currency": "MXN",
+          "price": 570,
+          "period": "month",
+          "confidence": "medium",
+          "verified": false,
+          "notes": "Standard monthly; annual-term promos as low as ~$323/mo advertised."
+        },
+        {
+          "country": "Brazil",
+          "iso2": "BR",
+          "currency": "BRL",
+          "price": 79.99,
+          "period": "month",
+          "confidence": "medium",
+          "verified": true,
+          "notes": "~$18 USD equivalent."
+        },
+        {
+          "country": "Chile",
+          "iso2": "CL",
+          "currency": "CLP",
+          "price": 22999,
+          "period": "month",
+          "confidence": "low",
+          "verified": false,
+          "notes": "Crowdsourced user-reported figure."
+        },
+        {
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "currency": "GBP",
+          "price": 29.99,
+          "period": "month",
+          "confidence": "medium",
+          "verified": false,
+          "notes": "Some accounts see \u00a324.99; VAT-inclusive."
+        },
+        {
+          "country": "Ireland",
+          "iso2": "IE",
+          "currency": "EUR",
+          "price": 29.99,
+          "period": "month",
+          "confidence": "low",
+          "verified": false,
+          "notes": "Standard eurozone Career price; VAT-inclusive."
+        },
+        {
+          "country": "France",
+          "iso2": "FR",
+          "currency": "EUR",
+          "price": 29.99,
+          "period": "month",
+          "confidence": "medium",
+          "verified": false,
+          "notes": "Standard eurozone Career price; VAT-inclusive."
+        },
+        {
+          "country": "Germany",
+          "iso2": "DE",
+          "currency": "EUR",
+          "price": 29.99,
+          "period": "month",
+          "confidence": "medium",
+          "verified": false,
+          "notes": "Standard eurozone Career price; VAT-inclusive."
+        },
+        {
+          "country": "Spain",
+          "iso2": "ES",
+          "currency": "EUR",
+          "price": 29.99,
+          "period": "month",
+          "confidence": "low",
+          "verified": false,
+          "notes": "Standard eurozone Career price; VAT-inclusive."
+        },
+        {
+          "country": "Italy",
+          "iso2": "IT",
+          "currency": "EUR",
+          "price": 29.99,
+          "period": "month",
+          "confidence": "low",
+          "verified": false,
+          "notes": "Standard eurozone Career price; VAT-inclusive."
+        },
+        {
+          "country": "Netherlands",
+          "iso2": "NL",
+          "currency": "EUR",
+          "price": 29.99,
+          "period": "month",
+          "confidence": "low",
+          "verified": false,
+          "notes": "Standard eurozone Career price; VAT-inclusive."
+        },
+        {
+          "country": "Belgium",
+          "iso2": "BE",
+          "currency": "EUR",
+          "price": 29.99,
+          "period": "month",
+          "confidence": "low",
+          "verified": false,
+          "notes": "Standard eurozone Career price; VAT-inclusive."
+        },
+        {
+          "country": "Austria",
+          "iso2": "AT",
+          "currency": "EUR",
+          "price": 29.99,
+          "period": "month",
+          "confidence": "low",
+          "verified": false,
+          "notes": "Standard eurozone Career price; VAT-inclusive."
+        },
+        {
+          "country": "Portugal",
+          "iso2": "PT",
+          "currency": "EUR",
+          "price": 29.99,
+          "period": "month",
+          "confidence": "low",
+          "verified": false,
+          "notes": "Standard eurozone Career price; VAT-inclusive."
+        },
+        {
+          "country": "Finland",
+          "iso2": "FI",
+          "currency": "EUR",
+          "price": 29.99,
+          "period": "month",
+          "confidence": "low",
+          "verified": false,
+          "notes": "Standard eurozone Career price; VAT-inclusive."
+        },
+        {
+          "country": "Greece",
+          "iso2": "GR",
+          "currency": "EUR",
+          "price": 29.99,
+          "period": "month",
+          "confidence": "low",
+          "verified": false,
+          "notes": "Standard eurozone Career price; VAT-inclusive."
+        },
+        {
+          "country": "Poland",
+          "iso2": "PL",
+          "currency": "PLN",
+          "price": 89.99,
+          "period": "month",
+          "confidence": "medium",
+          "verified": false,
+          "notes": "~$23.90 USD equivalent."
+        },
+        {
+          "country": "Turkey",
+          "iso2": "TR",
+          "currency": "TRY",
+          "price": 109.99,
+          "period": "month",
+          "confidence": "high",
+          "verified": true,
+          "notes": "Cheapest tracked market (~$2.36 USD); confirmed by two sources."
+        },
+        {
+          "country": "India",
+          "iso2": "IN",
+          "currency": "INR",
+          "price": 1850,
+          "period": "month",
+          "confidence": "medium",
+          "verified": true,
+          "notes": "Base price; 18% GST added at checkout (total ~\u20b92,180-2,400). Some crowdsourced reports cite \u20b9999 promo."
+        },
+        {
+          "country": "Pakistan",
+          "iso2": "PK",
+          "currency": "PKR",
+          "price": 4299,
+          "period": "month",
+          "confidence": "medium",
+          "verified": true,
+          "notes": "~$15.46 USD equivalent."
+        },
+        {
+          "country": "Japan",
+          "iso2": "JP",
+          "currency": "JPY",
+          "price": 3990,
+          "period": "month",
+          "confidence": "medium",
+          "verified": false,
+          "notes": "~$24.67 USD equivalent; tax-inclusive."
+        },
+        {
+          "country": "Singapore",
+          "iso2": "SG",
+          "currency": "SGD",
+          "price": 44.98,
+          "period": "month",
+          "confidence": "medium",
+          "verified": false,
+          "notes": "~$33 USD equivalent."
+        },
+        {
+          "country": "Australia",
+          "iso2": "AU",
+          "currency": "AUD",
+          "price": 44.99,
+          "period": "month",
+          "confidence": "high",
+          "verified": false,
+          "notes": "GST-inclusive."
+        },
+        {
+          "country": "Nigeria",
+          "iso2": "NG",
+          "currency": "NGN",
+          "price": 19900,
+          "period": "month",
+          "confidence": "medium",
+          "verified": true,
+          "notes": "~$14.44 USD equivalent; billed in NGN."
+        },
+        {
+          "country": "Egypt",
+          "iso2": "EG",
+          "currency": "EGP",
+          "price": 569.99,
+          "period": "month",
+          "confidence": "low",
+          "verified": true,
+          "notes": "Crowdsourced user-reported figure (~$12 USD)."
+        }
+      ]
+    },
+    {
+      "key": "duolingo",
+      "name": "Duolingo Super",
+      "plan": "Super Duolingo, individual (annual)",
+      "entries": [
+        {
+          "country": "United States",
+          "iso2": "US",
+          "currency": "USD",
+          "price": 83.99,
+          "period": "year",
+          "confidence": "high",
+          "verified": false,
+          "notes": "Web/direct annual price; App Store may show ~$95.99. Monthly is $12.99-13.99."
+        },
+        {
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "currency": "GBP",
+          "price": 59.99,
+          "period": "year",
+          "confidence": "high",
+          "verified": false,
+          "notes": "VAT-inclusive"
+        },
+        {
+          "country": "Brazil",
+          "iso2": "BR",
+          "currency": "BRL",
+          "price": 449.9,
+          "period": "year",
+          "confidence": "high",
+          "verified": false
+        },
+        {
+          "country": "Turkey",
+          "iso2": "TR",
+          "currency": "TRY",
+          "price": 329.99,
+          "period": "year",
+          "confidence": "medium",
+          "verified": true,
+          "notes": "Turkey pricing changes frequently with inflation; historically the cheapest market in USD terms"
+        },
+        {
+          "country": "India",
+          "iso2": "IN",
+          "currency": "INR",
+          "price": 6799,
+          "period": "year",
+          "confidence": "low",
+          "verified": false,
+          "notes": "Conflicting sources; some report far lower PPP annual price"
+        },
+        {
+          "country": "France",
+          "iso2": "FR",
+          "currency": "EUR",
+          "price": 74.9,
+          "period": "year",
+          "confidence": "medium",
+          "verified": false,
+          "notes": "VAT-inclusive"
+        },
+        {
+          "country": "Germany",
+          "iso2": "DE",
+          "currency": "EUR",
+          "price": 74.9,
+          "period": "year",
+          "confidence": "low",
+          "verified": false,
+          "notes": "Eurozone price assumed same as France; some aggregators cite \u20ac87-95"
+        },
+        {
+          "country": "Spain",
+          "iso2": "ES",
+          "currency": "EUR",
+          "price": 74.9,
+          "period": "year",
+          "confidence": "low",
+          "verified": false,
+          "notes": "papora cited \u20ac7.99/mo (\u20ac95.88/yr); conflicting"
+        },
+        {
+          "country": "Italy",
+          "iso2": "IT",
+          "currency": "EUR",
+          "price": 74.9,
+          "period": "year",
+          "confidence": "low",
+          "verified": false
+        },
+        {
+          "country": "Netherlands",
+          "iso2": "NL",
+          "currency": "EUR",
+          "price": 74.9,
+          "period": "year",
+          "confidence": "low",
+          "verified": false
+        },
+        {
+          "country": "Belgium",
+          "iso2": "BE",
+          "currency": "EUR",
+          "price": 74.9,
+          "period": "year",
+          "confidence": "low",
+          "verified": false
+        },
+        {
+          "country": "Austria",
+          "iso2": "AT",
+          "currency": "EUR",
+          "price": 74.9,
+          "period": "year",
+          "confidence": "low",
+          "verified": false
+        },
+        {
+          "country": "Portugal",
+          "iso2": "PT",
+          "currency": "EUR",
+          "price": 74.9,
+          "period": "year",
+          "confidence": "low",
+          "verified": false
+        },
+        {
+          "country": "Ireland",
+          "iso2": "IE",
+          "currency": "EUR",
+          "price": 74.9,
+          "period": "year",
+          "confidence": "low",
+          "verified": false
+        },
+        {
+          "country": "Finland",
+          "iso2": "FI",
+          "currency": "EUR",
+          "price": 74.9,
+          "period": "year",
+          "confidence": "low",
+          "verified": false
+        },
+        {
+          "country": "Greece",
+          "iso2": "GR",
+          "currency": "EUR",
+          "price": 74.9,
+          "period": "year",
+          "confidence": "low",
+          "verified": false
+        },
+        {
+          "country": "Japan",
+          "iso2": "JP",
+          "currency": "JPY",
+          "price": 9900,
+          "period": "year",
+          "confidence": "medium",
+          "verified": true,
+          "notes": "Web/direct annual; App Store higher"
+        },
+        {
+          "country": "South Korea",
+          "iso2": "KR",
+          "currency": "KRW",
+          "price": 112000,
+          "period": "year",
+          "confidence": "medium",
+          "verified": false
+        },
+        {
+          "country": "Egypt",
+          "iso2": "EG",
+          "currency": "EGP",
+          "price": 3999.99,
+          "period": "year",
+          "confidence": "medium",
+          "verified": false
+        },
+        {
+          "country": "Argentina",
+          "iso2": "AR",
+          "currency": "USD",
+          "price": 83.99,
+          "period": "year",
+          "confidence": "low",
+          "verified": false,
+          "notes": "Reported billed in USD, not ARS; may attract local card taxes"
+        },
+        {
+          "country": "Canada",
+          "iso2": "CA",
+          "currency": "CAD",
+          "price": 119.88,
+          "period": "year",
+          "confidence": "low",
+          "verified": true,
+          "notes": "Annual figure inferred"
+        },
+        {
+          "country": "Australia",
+          "iso2": "AU",
+          "currency": "AUD",
+          "price": 129.99,
+          "period": "year",
+          "confidence": "low",
+          "verified": true,
+          "notes": "Annual inferred; sources disagree"
+        },
+        {
+          "country": "Nigeria",
+          "iso2": "NG",
+          "currency": "NGN",
+          "price": 5300,
+          "period": "month",
+          "confidence": "medium",
+          "verified": false,
+          "notes": "App Store IAP price via appstoreprice.org; annual plan pricing unconfirmed"
+        },
+        {
+          "country": "South Africa",
+          "iso2": "ZA",
+          "currency": "ZAR",
+          "price": 149.99,
+          "period": "month",
+          "confidence": "low",
+          "verified": true,
+          "notes": "App Store IAP price via appstoreprice.org (monthly plan)"
+        }
+      ]
+    }
+  ]
+}
